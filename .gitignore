@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private documents and generated data
+data/documents/*
+data/processed/*
+data/index/*
+!data/documents/.gitkeep
+!data/processed/.gitkeep
+!data/index/.gitkeep
+
+# Model caches
+.cache/
+.cache/huggingface/
+models/
+
+# Editor and OS
+.DS_Store
+.vscode/
+.idea/
